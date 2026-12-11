@@ -21,7 +21,7 @@ public class Prestation {
             case 'C':
                 return 2;
             default:
-                return 3;  // pour celui là je suis pas sûr mais je voulais pas mettre return 0 vu que c le cas A
+                return 3;  // pour celui là je suis pas sûr mais je voulais pas mettre return 0 vu que c'est le cas A
         }
     }
     public String toString(){

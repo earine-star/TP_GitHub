@@ -30,4 +30,10 @@ public class Client {
     public boolean EstcequecestMoi(String nom, String tel){
         return this.nom.equals(nom) && this.tel.equals(tel);
     }
+    public String versFichier(){
+        if(email!=null){
+            return (nom+" : "+tel+" : "+email);
+        }
+        return (nom+" : "+tel);
+    }
 }

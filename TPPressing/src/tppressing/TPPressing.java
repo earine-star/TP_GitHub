@@ -6,12 +6,14 @@
  */
 package tppressing;
 
+import java.io.IOException;
+
 public class TPPressing {
 
     /**
      * @param args the command line arguments
      */
-    public static void main(String[] args) {
+    public static void main(String[] args) throws IOException {
         Client c1,c2;
         c1=new Client("ABC","0708091011");
         System.out.println("1er client : "+c1);
@@ -21,8 +23,9 @@ public class TPPressing {
         Etablissement etab;
         double[][]tab={{8,12,14},{4,4.20,4.40},{3,4.50,5.25},{5,5,8}};
         etab = new Etablissement("EPF",tab);
-        etab.ajouter("LMNOP","0606070708","LMNOP@epfedu.fr");
         System.out.println("client ajoute : "+etab.ajouter("LMNOP","0606070708","LMNOP@epfedu.fr"));
+        etab.ajouter("ABC","0708091011");
+        etab.versFichierClients();
     }
     
 }

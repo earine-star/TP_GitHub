@@ -26,4 +26,12 @@ public class Depot {
     public String toString(){
         return ("num : "+num+", client : "+client+", prestation : "+prest+", prix : "+prix+", joue et heure du depot : "+dateD);
     }
+    public void retirer(){
+        
+    }
+    public String versFichier(){
+        return (prest+" : "+repassage+" : "+prix);
+    }
+
+
 }
