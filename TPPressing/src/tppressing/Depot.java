@@ -4,12 +4,6 @@
  * Groupe TD DB
  * Novembre 2026
  */
-/* TP Pressing TP5
- * BOURHIS--LEZIER Earine
- * DE PASTORS Angelle
- * Groupe TD DB
- * Novembre 2026
- */
 package tppressing;
 
 import java.time.LocalDateTime;
@@ -30,6 +24,6 @@ public class Depot {
         this.dateD=dateD;
     }
     public String toString(){
-        return ("num : "+num+",client : "+client+",prestation : "+prest+",prix : "+prix+"joue et heure du depot : "+dateD);
+        return ("num : "+num+", client : "+client+", prestation : "+prest+", prix : "+prix+", joue et heure du depot : "+dateD);
     }
 }

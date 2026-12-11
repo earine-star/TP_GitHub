@@ -16,15 +16,13 @@ public class Prestation {
         return ("categorie : "+categorie);
     }
     public double lavage(double[][] tabTarifs){
-        
+        System.out.println("|TARIFS LAVAGE|");
     }
     public double sechage(double[][]tabTarifs){
-        
-    }
-    public double detachage(double[][]tabTarifs){
+        System.out.println("|TARIFS SECHAGE|");
         
     }
     public double nettoyage(double[][]tabTarifs){
-        
+        System.out.println("|TARIFS NETTOYAGE|");
     }
 }

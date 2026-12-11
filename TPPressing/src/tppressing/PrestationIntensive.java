@@ -17,4 +17,7 @@ public class PrestationIntensive extends PrestationStandard{
     public String toString(){
         return ("categorie : "+categorie);
     }
+    public double detachage(double[][]tabTarifs){
+        System.out.println("|TARIFS DETACHAGE|");
+    }
 }

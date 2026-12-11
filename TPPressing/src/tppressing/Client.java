@@ -20,11 +20,11 @@ public class Client {
         this.email=email;
     }
     public String toString(){
-        return ("nom : "+nom+",tel : "+tel+",email : " +email);
+        return ("nom : "+nom+", tel : "+tel+", email : " +email);
     }
     public boolean placerApres(Client autre){
-        if(this.nom.charAt(0)>autre.nom.charAt(0)){
-            
-        }
+        return this.nom.compareTo(autre.nom)>0;  //Formule du cours dans le chapitre 1
+                                                 //Si le résultat est positif, le client"this" est placé derrière le"autre"
+
     }
 }
