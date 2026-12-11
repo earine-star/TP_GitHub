@@ -15,5 +15,12 @@ public class PrestationExpress extends Prestation{
     }
     public String toString(){
         return ("categorie : "+categorie+",repassage : "+repassage);
-    }    
+    }
+    public double nettoyage(double[][] tabTarifs) {
+        double total = lavage(tabTarifs) + sechage(tabTarifs);
+        if (this.repassage==true) {
+            total += tabTarifs[3][IndiceCategorie()];
+        }
+        return total;
+    }
 }

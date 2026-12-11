@@ -7,9 +7,10 @@
 package tppressing;
 
 public class Client {
-    private String nom;
-    private String tel;
-    private String email;
+    
+    public String nom;
+    public String tel;
+    public String email;
     
     public Client(String nom,String tel){
         this.nom=nom;
@@ -25,6 +26,8 @@ public class Client {
     public boolean placerApres(Client autre){
         return this.nom.compareTo(autre.nom)>0;  //Formule du cours dans le chapitre 1
                                                  //Si le résultat est positif, le client"this" est placé derrière le"autre"
-
+    }
+    public boolean EstcequecestMoi(String nom, String tel){
+        return this.nom.equals(nom) && this.tel.equals(tel);
     }
 }

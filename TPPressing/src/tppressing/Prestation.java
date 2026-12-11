@@ -12,17 +12,25 @@ public class Prestation {
     public Prestation(char categorie){
         this.categorie=categorie;
     }
+    public int IndiceCategorie() {
+        switch (this.categorie) {
+            case 'A':
+                return 0;
+            case 'B':
+                return 1;
+            case 'C':
+                return 2;
+            default:
+                return 3;  // pour celui là je suis pas sûr mais je voulais pas mettre return 0 vu que c le cas A
+        }
+    }
     public String toString(){
         return ("categorie : "+categorie);
     }
     public double lavage(double[][] tabTarifs){
-        System.out.println("|TARIFS LAVAGE|");
+        return tabTarifs[0][IndiceCategorie()];
     }
     public double sechage(double[][]tabTarifs){
-        System.out.println("|TARIFS SECHAGE|");
-        
-    }
-    public double nettoyage(double[][]tabTarifs){
-        System.out.println("|TARIFS NETTOYAGE|");
+        return tabTarifs[1][IndiceCategorie()];
     }
 }

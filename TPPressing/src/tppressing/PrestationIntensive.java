@@ -17,7 +17,17 @@ public class PrestationIntensive extends PrestationStandard{
     public String toString(){
         return ("categorie : "+categorie);
     }
-    public double detachage(double[][]tabTarifs){
-        System.out.println("|TARIFS DETACHAGE|");
+    private double CoefficientMajoration() {
+        int indice = this.typeTache-1;
+        if (indice >= 0 && indice < MAJORATIONS.length) {
+            return MAJORATIONS[indice];
+        }
+        return 1.0;
+    }
+    public double lavage(double[][] tabTarifs) {
+        return super.lavage(tabTarifs)*CoefficientMajoration();
+    }
+    public double detachage(double[][] tabTarifs) {
+        return super.detachage(tabTarifs)*CoefficientMajoration();
     }
 }
