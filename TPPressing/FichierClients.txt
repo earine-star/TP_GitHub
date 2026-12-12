@@ -1,2 +1,3 @@
-ABC : 0708091011
-LMNOP : 0606070708 : LMNOP@epfedu.fr
+chat : 0702020202 : chat@epfedu.fr
+chien : 0701010101 : 
+poisson : 0703030303 : 

@@ -1,19 +1,25 @@
-/* TP Pressing TP5
- * BOURHIS--LEZIER Earine
- * DE PASTORS Angelle
- * Groupe TD DB
- * Novembre 2026
+/* Earine BOURHIS LEZIER, Angelle DE PASTORS
+ * Groupe D
+ * L'objectif du TP est d'écrire un programme permettant de gérer les activités d'un pressing. 
+ * 17/11/26
  */
 package tppressing;
 
-public class Prestation {
+/**
+ *
+ * @author USER
+ */
+public abstract class Prestation {
     protected char categorie;
     
     public Prestation(char categorie){
-        this.categorie=categorie;
+        this.categorie = categorie;
+        
     }
-    public int IndiceCategorie() {
-        switch (this.categorie) {
+    public abstract String toString (); // on peut la mettre en abstract car on retrouve des methodes toString() dans chacune des filles de Prestation
+    
+    public int IndiceCategorie() {// elle n'est pas dans toutes les filles de prestation donc ne doit pas etre abstraite
+        switch (this.categorie) { // permet d'attribuer un indice aux categories pour simplifier les methodes qui utilisent les categories
             case 'A':
                 return 0;
             case 'B':
@@ -21,16 +27,15 @@ public class Prestation {
             case 'C':
                 return 2;
             default:
-                return 3;  // pour celui là je suis pas sûr mais je voulais pas mettre return 0 vu que c'est le cas A
+                return 3;
         }
     }
-    public String toString(){
-        return ("categorie : "+categorie);
-    }
-    public double lavage(double[][] tabTarifs){
+    
+    public double lavage(double[][] tabTarifs){// elle n'est pas dans toutes les filles de prestation donc ne doit pas etre abstraite
         return tabTarifs[0][IndiceCategorie()];
     }
-    public double sechage(double[][]tabTarifs){
+    public double sechage(double[][] tabTarifs){ // elle n'est pas dans toutes les filles de prestation donc ne doit pas etre abstraite
         return tabTarifs[1][IndiceCategorie()];
-    }
+    }    
+    public abstract String versFichier(); // on peut la mettre en abstract car on retrouve des methodes versFichier() dans chacune des filles de Prestation
 }
