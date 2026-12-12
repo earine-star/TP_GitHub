@@ -35,5 +35,6 @@ Gestion de versions : Git / GitHub (suivi de l'avancement du projet par commits 
 
 HISTORIQUE DES COMMIT ET ETAT DU DEPOT
 
+Une version fonctionnelle du projet à la date de remise.
 
 """
